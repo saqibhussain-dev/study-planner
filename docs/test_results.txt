@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+rootdir: /home/claude/p/study-planner
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.13.0, anyio-4.16.0
+collecting ... collected 23 items
+
+tests/test_integration.py::test_register_login_rules PASSED              [  4%]
+tests/test_integration.py::test_ownership PASSED                         [  8%]
+tests/test_integration.py::test_protected_calls_denied[none] PASSED      [ 13%]
+tests/test_integration.py::test_protected_calls_denied[expired] PASSED   [ 17%]
+tests/test_integration.py::test_protected_calls_denied[tampered] PASSED  [ 21%]
+tests/test_integration.py::test_dependencies_priority_schedule PASSED    [ 26%]
+tests/test_integration.py::test_seed_data PASSED                         [ 30%]
+tests/test_integration.py::test_app_starts PASSED                        [ 34%]
+tests/test_unit.py::test_priority_bounds PASSED                          [ 39%]
+tests/test_unit.py::test_priority_invalid[0-1] PASSED                    [ 43%]
+tests/test_unit.py::test_priority_invalid[6-1] PASSED                    [ 47%]
+tests/test_unit.py::test_priority_invalid[3--1] PASSED                   [ 52%]
+tests/test_unit.py::test_workload PASSED                                 [ 56%]
+tests/test_unit.py::test_cycles_and_blockers PASSED                      [ 60%]
+tests/test_unit.py::test_schedule_rules PASSED                           [ 65%]
+tests/test_unit.py::test_zero_capacity_reports_all PASSED                [ 69%]
+tests/test_unit.py::test_analytics PASSED                                [ 73%]
+tests/test_unit.py::test_jwt_claims PASSED                               [ 78%]
+tests/test_unit.py::test_bad_tokens[missing] PASSED                      [ 82%]
+tests/test_unit.py::test_bad_tokens[empty] PASSED                        [ 86%]
+tests/test_unit.py::test_bad_tokens[malformed] PASSED                    [ 91%]
+tests/test_unit.py::test_bad_tokens[expired] PASSED                      [ 95%]
+tests/test_unit.py::test_bad_tokens[bad-signature] PASSED                [100%]
+
+============================== 23 passed in 8.34s ==============================
